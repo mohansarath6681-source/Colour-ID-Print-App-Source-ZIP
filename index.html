@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b72"><link rel="manifest" href="manifest.json">
+<title>Colour ID Print Helper</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Colour ID Print Helper</h1><p>PDF के मूल पेज को कार्ड-साइज प्रिंट लेआउट में रखें</p></header>
+<main>
+<section class="panel">
+<h2>1. PDF अपलोड करें</h2>
+<input id="pdfFile" type="file" accept="application/pdf">
+<p class="hint">पहला पेज Front और दूसरा पेज Back माना जाएगा। मूल लिखावट/डिजाइन में बदलाव नहीं किया जाता।</p>
+<div class="controls">
+<label>कार्ड चौड़ाई (mm)<input id="cw" type="number" value="85.6" min="30" max="180" step="0.1"></label>
+<label>कार्ड ऊँचाई (mm)<input id="ch" type="number" value="54" min="20" max="120" step="0.1"></label>
+</div>
+<button id="make" disabled>प्रिंट PDF तैयार करें</button>
+<p id="status" role="status"></p>
+<a id="download" hidden>PDF डाउनलोड करें</a>
+</section>
+<section class="panel"><h2>2. प्रीव्यू</h2><div class="preview"><canvas id="front"></canvas><canvas id="back"></canvas></div><p class="hint">A4 शीट पर दोनों पेज कार्ड के आकार में रखे जाएंगे। प्रिंट करते समय 100% / Actual Size चुनें।</p></section>
+</main>
+<footer>यह सामान्य दस्तावेज़ प्रिंटिंग टूल है। यह सरकारी कार्ड जारी, सत्यापित या नया नहीं बनाता। फाइल आपके डिवाइस पर ही प्रोसेस होती है।</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="app.js"></script>
+</body></html>

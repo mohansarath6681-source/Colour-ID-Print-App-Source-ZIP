@@ -1,0 +1,9 @@
+{
+  "name": "Colour ID Print Helper",
+  "short_name": "ID Print",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f5fa",
+  "theme_color": "#123b72",
+  "icons": []
+}
